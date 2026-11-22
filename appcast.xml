@@ -3,10 +3,10 @@
   <channel>
     <title>Lipi</title>
     <item>
-      <title>Lipi 0.9.9</title>
-      <pubDate>Thu, 19 Nov 2026 16:30:36 GMT</pubDate>
-      <sparkle:version>122</sparkle:version>
-      <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
+      <title>Lipi 0.9.10</title>
+      <pubDate>Sun, 22 Nov 2026 12:06:21 GMT</pubDate>
+      <sparkle:version>127</sparkle:version>
+      <sparkle:shortVersionString>0.9.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,14 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="122" data-v="0.9.9"><h3>v0.9.9<span class="tag">설치할 버전</span><small>2026-11-20</small></h3>
+<section data-sparkle-version="127" data-v="0.9.10"><h3>v0.9.10<span class="tag">설치할 버전</span><small>2026-11-22</small></h3>
+<ul>
+<li>새로: 설정 › 로그 탭(업데이트 앞). 앱 · 업데이트 · 설정 변경 · 자막 · 크롬 확장 로그를 따로 저장하고, 로그마다 켜기/끄기 · 크기(지금 / 한도 · 파일 수) · 지우기…, 「모두 켜기」 · 「모두 끄기」, 「로그 내보내기…」(Lipi-logs-날짜.zip 하나에 모든 로그와 info.txt) · 「Finder에서 보기」 · 「로그 초기화…」.</li>
+<li>바뀜: 로그는 로그마다 파일 5개를 돌려 써서 한도(앱 · 자막 · 크롬 확장 20 MB, 업데이트 · 설정 변경 5 MB) 안에 둡니다. 예전 하나짜리 기록 파일(lipi.log)은 지웁니다.</li>
+<li>바뀜: 설정 값을 바꾸면 설정 변경 로그에 ‘전 → 후’로 남습니다(Claude API 키는 「(바뀜)」만, 주제 내용은 개수만). 음성 인식이 들은 글은 로그에 남기지 않습니다.</li>
+<li>바뀜: 화면 · 일반 › 「기록 파일 보기」는 로그 폴더를 엽니다.</li>
+</ul></section>
+<section data-sparkle-version="122" data-v="0.9.9"><h3>v0.9.9<small>2026-11-20</small></h3>
 <ul>
 <li>고침: 설정 › 업데이트 빨간 상자의 「자동 확인 끄기」 단추 글자를 빨강에서 기본 글자색으로. 회색 단추 위 빨간 글자가 다크에서 오히려 잘 안 보였습니다(라이트도 같게).</li>
 </ul></section>
@@ -72,7 +79,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>새로: 저장된 값 초기화(설정 › 화면 · 일반 맨 아래). 화면 · 자막 창 · 설정 · 주제 · 사용량 기록 · API 키를 골라 지웁니다. 녹음 · 자막 파일과 내려받은 모델은 지우지 않습니다.</li>
 <li>바뀜: 메뉴 막대 메뉴의 「Lipi 창 열기 (설정) ⌘,」 를 「Lipi 창 열기」로. 새 버전이 있으면 「새 버전 — 업데이트…」 줄이 생깁니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/lipi-releases/main/releases/Lipi-0.9.9.zip" length="13702521" type="application/octet-stream" sparkle:edSignature="8uKncVKO5VI1/yLvHdPR4AvH8vwqmiWYLTiUyfH16exFEr8VfFHcBUyXwGohOh7TCsFLiGCgdC5ep+EEOVerCw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/lipi-releases/main/releases/Lipi-0.9.10.zip" length="13743707" type="application/octet-stream" sparkle:edSignature="pUyjMo+3QpFjqfvFEwb/WVNA+sQuwWmpEOAO2yCIfM6pXXA9WfyYVlrJGk0FkQVPY3T1decIcVskZMX1P0UXDw=="/>
     </item>
   </channel>
 </rss>
